@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App background -->
+    <color name="background_blue">#6498FF</color>
+
+    <!-- Grid -->
+    <color name="cell_white">#FFFFFF</color>
+    <color name="cell_border">#3A5FCC</color>
+    <color name="grid_frame">#1E3A8A</color>
+
+    <!-- Letters -->
+    <color name="letter_typed">#1565C0</color>
+    <color name="letter_solver">#424242</color>
+
+    <!-- Text on blue background -->
+    <color name="text_on_blue">#FFFFFF</color>
+    <color name="text_error_on_blue">#FFCDD2</color>
+
+    <!-- Buttons -->
+    <color name="button_clear_container">#FFFFFF</color>
+    <color name="button_clear_content">#1565C0</color>
+    <color name="button_solve_container">#1E3A8A</color>
+    <color name="button_solve_content">#FFFFFF</color>
+    <color name="button_puzzle_container">#3A5FCC</color>
+    <color name="button_puzzle_content">#FFFFFF</color>
+</resources>
