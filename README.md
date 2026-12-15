@@ -14,3 +14,6 @@ A Wordament Solver made for Android built with Kotlin and Jetpack Compose.
 6. After you have filled all the tiles, press "Solve" and all possible words are shown in a list from longest to shortest and alphabetically.
 7. You can select filters to show words with a specific order of letters or words that have a specific number of letters.
 8. By pressing "Clear", all tiles are emptied and the word filters are cleared.
+
+# See also
+[Sudoku Solver](https://github.com/GeometryEmperor/SudokuSolver)
