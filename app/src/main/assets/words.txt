@@ -146928,7 +146928,6 @@ ijo
 ijolite
 ijore
 ijussite
-ikan
 ikary
 ikat
 ike
@@ -159507,8 +159506,6 @@ izzard
 izzards
 izzat
 izzy
-j
-ja
 jaalin
 jaap
 jab
@@ -160847,7 +160844,6 @@ jezebels
 jezekite
 jeziah
 jezreelite
-jg
 jger
 jharal
 jheel
@@ -160855,7 +160851,6 @@ jhool
 jhow
 jhuria
 jhvh
-ji
 jianyun
 jiao
 jib
@@ -161125,7 +161120,6 @@ jnanashakti
 jnanendriya
 jnd
 jnt
-jo
 joachim
 joachimite
 joan
@@ -161677,10 +161671,6 @@ jows
 jowser
 jowter
 jozy
-jr
-js
-jt
-ju
 juamave
 juan
 juang
@@ -162347,8 +162337,6 @@ juxtaterrestrial
 juxtatropical
 juza
 jwahar
-k
-ka
 kaaba
 kaama
 kaas
@@ -163173,10 +163161,8 @@ kazi
 kazoo
 kazoos
 kazuhiro
-kb
 kbar
 kbps
-kc
 kcal
 kea
 keach
@@ -163908,7 +163894,6 @@ kewpie
 kex
 kexes
 kexy
-kg
 kgf
 kgr
 kha
@@ -164054,8 +164039,6 @@ khutuktu
 khuzi
 khvat
 khwarazmian
-ki
-ky
 kiaat
 kiabooca
 kyabuka
@@ -165002,7 +164985,6 @@ kizilbash
 kjeldahl
 kjeldahlization
 kjeldahlize
-kl
 klaberjass
 klafter
 klaftern
@@ -165108,11 +165090,9 @@ klutziest
 klutziness
 kluxer
 klva
-km
 kmel
 kmet
 kmole
-kn
 knab
 knabble
 knack
@@ -165493,7 +165473,6 @@ knut
 knute
 knuth
 knutty
-ko
 koa
 koae
 koala
@@ -165922,7 +165901,6 @@ kozuka
 kpc
 kph
 kpuesi
-kr
 kra
 kraal
 kraaled
@@ -166084,7 +166062,6 @@ ksar
 kshatriya
 kshatriyahood
 ksi
-kt
 kthibh
 kua
 kuan
@@ -166263,7 +166240,6 @@ kuvasz
 kuvaszok
 kuvera
 kuwait
-kv
 kvah
 kvar
 kvarner
@@ -166279,7 +166255,6 @@ kvint
 kvinter
 kvutza
 kvutzah
-kw
 kwacha
 kwachas
 kwaiken
